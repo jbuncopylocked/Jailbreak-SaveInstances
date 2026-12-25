@@ -114,7 +114,9 @@
 | [`Fall`](https://github.com/jbuncopylocked/Jailbreak-SaveInstances/raw/main/2026/Fall.rbxl) | Oct-31-2026 |
 |||
 | [`The Takeback`](https://github.com/jbuncopylocked/Jailbreak-SaveInstances/raw/main/2026/The%20Takeback.rbxl) | Nov-22-2026 |
-
+| | |
+| [`Winter`](https://github.com/jbuncopylocked/Jailbreak-SaveInstances/raw/main/2026/Winter.rbxl) | Dec-23-2026 |
+| [`Winter (Night)`](https://github.com/jbuncopylocked/Jailbreak-SaveInstances/raw/main/2026/Winter_Night.rbxl) / <br> [`Winter (Blizzard)`](https://github.com/jbuncopylocked/Jailbreak-SaveInstances/raw/main/2026/Winter_Blizzard.rbxl) | Dec-24-2026 |
 </details>
 
 ---
